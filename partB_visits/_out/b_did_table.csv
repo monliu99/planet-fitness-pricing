@@ -1,0 +1,84 @@
+spec,term,coef,se,p,pct,pct_lo,pct_hi,n_obs,n_clubs,n_pf_clubs,n_control_clubs,n_periods,n_treat_obs,fe
+baseline,post_dma,-0.0022139,0.018254,0.9035,-0.22114,-3.7333,3.4191,30584,760,210,550,44,3517,club_id + month + brand_moy
+baseline,post_rest,0.093161,0.018435,5.4413e-07,9.7639,5.8625,13.809,30584,760,210,550,44,2491,club_id + month + brand_moy
+baseline,post_all,0.03733,0.013399,0.0054677,3.8035,1.1088,6.5701,30584,760,210,550,44,6008,club_id + month + brand_moy
+baseline,post_dma_y1,-0.011859,0.015372,0.44067,-1.1789,-4.1164,1.8486,30584,760,210,550,44,1222,club_id + month + brand_moy
+baseline,post_dma_y2,0.0036601,0.02123,0.86317,0.36668,-3.7303,4.638,30584,760,210,550,44,2295,club_id + month + brand_moy
+baseline,post_rest_y1,0.070586,0.015656,7.559e-06,7.3137,4.0656,10.663,30584,760,210,550,44,1084,club_id + month + brand_moy
+baseline,post_rest_y2,0.11335,0.022346,4.9468e-07,12.002,7.1948,17.025,30584,760,210,550,44,1407,club_id + month + brand_moy
+baseline,post_all_y1,0.026897,0.011065,0.015296,2.7261,0.51885,4.9819,30584,760,210,550,44,2306,club_id + month + brand_moy
+baseline,post_all_y2,0.045348,0.01617,0.0051702,4.6392,1.3697,8.0141,30584,760,210,550,44,3702,club_id + month + brand_moy
+baseline,post_dma_test,-0.015873,0.016178,0.32682,-1.5748,-4.6515,1.6012,30584,760,210,550,44,606,club_id + month + brand_moy
+baseline,post_dma_after,0.0009954,0.019662,0.95964,0.09959,-3.6905,4.0388,30584,760,210,550,44,2911,club_id + month + brand_moy
+baseline,post_rest,0.094618,0.018712,5.3546e-07,9.9239,5.9593,14.037,30584,760,210,550,44,2491,club_id + month + brand_moy
+"baseline, SEs clustered by county",post_dma,-0.0022139,0.024229,0.92757,-0.22114,-4.9629,4.7572,30584,760,210,550,44,3517,club_id + month + brand_moy
+"baseline, SEs clustered by county",post_rest,0.093161,0.02098,5.1078e-05,9.7639,5.2323,14.491,30584,760,210,550,44,2491,club_id + month + brand_moy
+"baseline, SEs clustered by county",post_all,0.03733,0.017508,0.038029,3.8035,0.2149,7.5207,30584,760,210,550,44,6008,club_id + month + brand_moy
+"baseline, SEs clustered by county",post_dma_y1,-0.011859,0.019059,0.53668,-1.1789,-4.8922,2.6794,30584,760,210,550,44,1222,club_id + month + brand_moy
+"baseline, SEs clustered by county",post_dma_y2,0.0036601,0.028192,0.89724,0.36668,-5.1614,6.217,30584,760,210,550,44,2295,club_id + month + brand_moy
+"baseline, SEs clustered by county",post_rest_y1,0.070586,0.017893,0.00025416,7.3137,3.5236,11.243,30584,760,210,550,44,1084,club_id + month + brand_moy
+"baseline, SEs clustered by county",post_rest_y2,0.11335,0.025474,4.9583e-05,12.002,6.4126,17.885,30584,760,210,550,44,1407,club_id + month + brand_moy
+"baseline, SEs clustered by county",post_all_y1,0.026897,0.013497,0.051877,2.7261,-0.022749,5.5506,30584,760,210,550,44,2306,club_id + month + brand_moy
+"baseline, SEs clustered by county",post_all_y2,0.045348,0.021357,0.0388,4.6392,0.24326,9.2279,30584,760,210,550,44,3702,club_id + month + brand_moy
+"baseline, SEs clustered by county",post_dma_test,-0.015873,0.017721,0.37478,-1.5748,-5.0182,1.9935,30584,760,210,550,44,606,club_id + month + brand_moy
+"baseline, SEs clustered by county",post_dma_after,0.0009954,0.026447,0.97013,0.09959,-5.0815,5.5635,30584,760,210,550,44,2911,club_id + month + brand_moy
+"baseline, SEs clustered by county",post_rest,0.094618,0.021449,5.6263e-05,9.9239,5.2864,14.766,30584,760,210,550,44,2491,club_id + month + brand_moy
+balanced panel,post_dma,-0.001174,0.019143,0.95112,-0.11733,-3.8025,3.709,27188,624,181,443,44,3102,club_id + month + brand_moy
+balanced panel,post_rest,0.093958,0.018676,6.3963e-07,9.8513,5.8954,13.955,27188,624,181,443,44,2349,club_id + month + brand_moy
+balanced panel,post_all,0.039821,0.013769,0.0039604,4.0625,1.2864,6.9146,27188,624,181,443,44,5451,club_id + month + brand_moy
+balanced panel,post_dma_y1,-0.01171,0.016252,0.47147,-1.1642,-4.2687,2.041,27188,624,181,443,44,1128,club_id + month + brand_moy
+balanced panel,post_dma_y2,0.0050023,0.022041,0.82053,0.50149,-3.7558,4.947,27188,624,181,443,44,1974,club_id + month + brand_moy
+balanced panel,post_rest_y1,0.075848,0.015622,1.5218e-06,7.8799,4.6206,11.241,27188,624,181,443,44,1044,club_id + month + brand_moy
+balanced panel,post_rest_y2,0.11049,0.022552,1.2281e-06,11.682,6.844,16.739,27188,624,181,443,44,1305,club_id + month + brand_moy
+balanced panel,post_all_y1,0.030376,0.011354,0.0076587,3.0842,0.81129,5.4084,27188,624,181,443,44,2172,club_id + month + brand_moy
+balanced panel,post_all_y2,0.046984,0.016503,0.0045596,4.8105,1.4682,8.2629,27188,624,181,443,44,3279,club_id + month + brand_moy
+control without Blink,post_dma,-0.0039967,0.018396,0.82806,-0.39888,-3.932,3.2642,28097,698,210,488,44,3517,club_id + month + brand_moy
+control without Blink,post_rest,0.091446,0.018584,1.0765e-06,9.5758,5.6498,13.648,28097,698,210,488,44,2491,club_id + month + brand_moy
+control without Blink,post_all,0.035575,0.01357,0.0089417,3.6215,0.89726,6.4194,28097,698,210,488,44,6008,club_id + month + brand_moy
+control without Blink,post_dma_y1,-0.013417,0.015462,0.38584,-1.3328,-4.2832,1.7086,28097,698,210,488,44,1222,club_id + month + brand_moy
+control without Blink,post_dma_y2,0.0017448,0.021442,0.93517,0.17463,-3.955,4.4819,28097,698,210,488,44,2295,club_id + month + brand_moy
+control without Blink,post_rest_y1,0.068925,0.015804,1.4894e-05,7.1356,3.8622,10.512,28097,698,210,488,44,1084,club_id + month + brand_moy
+control without Blink,post_rest_y2,0.11168,0.022532,9.0296e-07,11.815,6.9763,16.873,28097,698,210,488,44,1407,club_id + month + brand_moy
+control without Blink,post_all_y1,0.02529,0.011179,0.023987,2.5613,0.3347,4.8372,28097,698,210,488,44,2306,club_id + month + brand_moy
+control without Blink,post_all_y2,0.043526,0.016426,0.0082373,4.4487,1.1339,7.8721,28097,698,210,488,44,3702,club_id + month + brand_moy
+plan chains only,post_dma,-0.0072806,0.01843,0.69295,-0.72541,-4.2543,2.9336,24265,604,210,394,44,3517,club_id + month + brand_moy
+plan chains only,post_rest,0.089324,0.01861,2.0041e-06,9.3435,5.4194,13.414,24265,604,210,394,44,2491,club_id + month + brand_moy
+plan chains only,post_all,0.032773,0.013576,0.01607,3.3316,0.61307,6.1236,24265,604,210,394,44,6008,club_id + month + brand_moy
+plan chains only,post_dma_y1,-0.016678,0.015465,0.28125,-1.654,-4.596,1.3787,24265,604,210,394,44,1222,club_id + month + brand_moy
+plan chains only,post_dma_y2,-0.0013884,0.021522,0.94858,-0.13875,-4.2716,4.1725,24265,604,210,394,44,2295,club_id + month + brand_moy
+plan chains only,post_rest_y1,0.065935,0.015897,3.8429e-05,6.8157,3.5324,10.203,24265,604,210,394,44,1084,club_id + month + brand_moy
+plan chains only,post_rest_y2,0.11071,0.022511,1.1296e-06,11.707,6.8757,16.756,24265,604,210,394,44,1407,club_id + month + brand_moy
+plan chains only,post_all_y1,0.022156,0.01121,0.048553,2.2404,0.014122,4.5162,24265,604,210,394,44,2306,club_id + month + brand_moy
+plan chains only,post_all_y2,0.041214,0.016465,0.012574,4.2076,0.89179,7.6323,24265,604,210,394,44,3702,club_id + month + brand_moy
+county x month FE,post_dma,0.0083368,0.017254,0.62911,0.83716,-2.5212,4.3113,29768,740,196,544,44,3494,club_id + county_month + brand_moy
+county x month FE,post_rest,0.055697,0.028014,0.047159,5.7278,0.070103,11.705,29768,740,196,544,44,2121,club_id + county_month + brand_moy
+county x month FE,post_all,0.026227,0.015082,0.082453,2.6574,-0.33755,5.7423,29768,740,196,544,44,5615,club_id + county_month + brand_moy
+county x month FE,post_dma_y1,0.0031722,0.014493,0.8268,0.31773,-2.4962,3.2129,29768,740,196,544,44,1210,club_id + county_month + brand_moy
+county x month FE,post_dma_y2,0.011384,0.020235,0.5739,1.1449,-2.7944,5.2438,29768,740,196,544,44,2284,club_id + county_month + brand_moy
+county x month FE,post_rest_y1,0.033511,0.023411,0.15273,3.4079,-1.2372,8.2713,29768,740,196,544,44,924,club_id + county_month + brand_moy
+county x month FE,post_rest_y2,0.0743,0.033568,0.027174,7.713,0.84351,15.05,29768,740,196,544,44,1197,club_id + county_month + brand_moy
+county x month FE,post_all_y1,0.016308,0.013058,0.2121,1.6442,-0.92839,4.2836,29768,740,196,544,44,2134,club_id + county_month + brand_moy
+county x month FE,post_all_y2,0.033019,0.017562,0.060481,3.357,-0.14571,6.9825,29768,740,196,544,44,3481,club_id + county_month + brand_moy
+region-specific month FE + seasonality,post_dma,0.0099934,0.018513,0.58948,1.0044,-2.6005,4.7426,30584,760,210,550,44,3517,club_id + region_month + season_r
+region-specific month FE + seasonality,post_rest,0.085913,0.02603,0.0010103,8.9711,3.5426,14.684,30584,760,210,550,44,2491,club_id + region_month + season_r
+region-specific month FE + seasonality,post_all,0.041471,0.015295,0.0068501,4.2343,1.1512,7.4113,30584,760,210,550,44,6008,club_id + region_month + season_r
+region-specific month FE + seasonality,post_dma_y1,-0.00017167,0.015682,0.99127,-0.017166,-3.0483,3.1088,30584,760,210,550,44,1222,club_id + region_month + season_r
+region-specific month FE + seasonality,post_dma_y2,0.016071,0.021411,0.45312,1.6201,-2.5626,5.9824,30584,760,210,550,44,2295,club_id + region_month + season_r
+region-specific month FE + seasonality,post_rest_y1,0.053021,0.022825,0.020445,5.4452,0.82475,10.277,30584,760,210,550,44,1084,club_id + region_month + season_r
+region-specific month FE + seasonality,post_rest_y2,0.11458,0.030429,0.00017898,12.141,5.6381,19.044,30584,760,210,550,44,1407,club_id + region_month + season_r
+region-specific month FE + seasonality,post_all_y1,0.024833,0.013571,0.067673,2.5144,-0.18074,5.2823,30584,760,210,550,44,2306,club_id + region_month + season_r
+region-specific month FE + seasonality,post_all_y2,0.053513,0.017605,0.0024499,5.497,1.9133,9.2068,30584,760,210,550,44,3702,club_id + region_month + season_r
+weekly,post_dma,0.0018928,0.017255,0.91268,0.18946,-3.1475,3.6414,136357,765,210,555,195,15477,club_id + week_start + brand_moy
+weekly,post_rest,0.096695,0.018768,3.2819e-07,10.152,6.1679,14.287,136357,765,210,555,195,10807,club_id + week_start + brand_moy
+weekly,post_all,0.040872,0.012993,0.0017217,4.1719,1.5484,6.8632,136357,765,210,555,195,26284,club_id + week_start + brand_moy
+imputation estimator,post_dma,-0.0052466,0.018545,0.77733,-0.52328,-4.0797,3.165,30865,760,210,550,44,3517,club_id + month + brand_moy
+imputation estimator,post_rest,0.099347,0.018947,2.0463e-07,10.445,6.4124,14.63,30865,760,210,550,44,2491,club_id + month + brand_moy
+imputation estimator,post_all,0.038119,0.013686,0.0054815,3.8855,1.1316,6.7144,30865,760,210,550,44,6008,club_id + month + brand_moy
+with each cohort's PF pre-trend (fragile),post_dma,-0.13542,0.089276,0.12972,-12.665,-26.705,4.0641,30865,760,210,550,44,3517,club_id + month + brand_moy
+with each cohort's PF pre-trend (fragile),post_rest,-0.038003,0.027624,0.16931,-3.729,-8.8107,1.6358,30865,760,210,550,44,2491,club_id + month + brand_moy
+with each cohort's PF pre-trend (fragile),post_all,-0.095029,0.053254,0.074748,-9.0654,-18.092,0.95583,30865,760,210,550,44,6008,club_id + month + brand_moy
+with each cohort's PF pre-trend (fragile),trend_dma,0.071,0.046171,0.12453,7.3581,-1.9447,17.543,30865,760,210,550,44,8854.3,club_id + month + brand_moy
+with each cohort's PF pre-trend (fragile),trend_rest,0.071901,0.016683,1.8496e-05,7.4549,3.9926,11.032,30865,760,210,550,44,7594.8,club_id + month + brand_moy
+naive: no chain seasonality,post_dma,0.0065746,0.018114,0.71674,0.65963,-2.8569,4.3034,30584,760,210,550,44,3517,club_id + month
+naive: no chain seasonality,post_rest,0.083703,0.01802,4.0071e-06,8.7306,4.9515,12.646,30584,760,210,550,44,2491,club_id + month
+naive: no chain seasonality,post_all,0.038553,0.013252,0.0037299,3.9306,1.2616,6.6699,30584,760,210,550,44,6008,club_id + month

@@ -1,0 +1,23 @@
+[project]
+name = "esai-partc-markets"
+version = "0.1.0"
+description = "ESAI final project, Part C: county markets (ACS income and adult population, gym counts)"
+requires-python = ">=3.12"
+dependencies = [
+    "geopandas>=1.2.1",
+    "matplotlib>=3.11.2",
+    "polars>=2.2.0",
+    "pyarrow>=26.0.1",
+    "pyogrio>=0.13.0",
+    "python-pptx>=1.0.2",
+    "requests>=2.34.2",
+    "scipy>=1.18.1",
+]
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

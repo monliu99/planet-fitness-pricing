@@ -1,0 +1,16 @@
+row,nest,calibrated_on,year,visits_per_member,advan_median_visits,members_per_club,n_club_months,n_clubs,note,source
+year,premium,Life Time,2023,1.0041664762631926,4502.5,4483.818277578002,108.0,15.0,recommended: use the factor for the observation's nest and year,
+year,premium,Life Time,2024,1.110788801756143,4998.5,4499.9553399327,140.0,17.0,recommended: use the factor for the observation's nest and year,
+year,premium,Life Time,2025,1.275445315600569,5668.0,4443.9380745470135,144.0,16.0,recommended: use the factor for the observation's nest and year,
+year,premium,Life Time,2026,1.3778289045359697,6016.0,4366.289588057445,96.0,16.0,recommended: use the factor for the observation's nest and year,
+year,budget,Planet Fitness,2023,1.4418753686319534,10321.0,7158.0389155218945,1503.0,189.0,recommended: use the factor for the observation's nest and year,
+year,budget,Planet Fitness,2024,1.4650199333063725,10621.0,7249.730709144475,1722.0,194.0,recommended: use the factor for the observation's nest and year,
+year,budget,Planet Fitness,2025,1.5399823335163212,11103.0,7209.822968973902,1795.0,208.0,recommended: use the factor for the observation's nest and year,
+year,budget,Planet Fitness,2026,1.674407455341574,12090.0,7220.4647449647655,1236.0,207.0,recommended: use the factor for the observation's nest and year,
+pooled,budget,Planet Fitness,,1.5303212726990552,,,,,alternative: mean of 4 yearly factors (coefficient of variation 0.07),
+sensitivity_x0.5,budget,Planet Fitness,,0.7651606363495276,,,,,half the pooled factor,
+sensitivity_x2,budget,Planet Fitness,,3.0606425453981103,,,,,double the pooled factor,
+pooled,premium,Life Time,,1.1920573745389687,,,,,alternative: mean of 4 yearly factors (coefficient of variation 0.14),
+sensitivity_x0.5,premium,Life Time,,0.5960286872694843,,,,,half the pooled factor,
+sensitivity_x2,premium,Life Time,,2.3841147490779373,,,,,double the pooled factor,
+benchmark_not_advan_scale,premium,Life Time,2023,11.25,,,,,"Life Time-reported 135 average visits per membership in 2023 (11.25/month); true visits, not Advan scale",https://www.sec.gov/Archives/edgar/data/1869198/000186919824000005/lth-20231231xex991.htm

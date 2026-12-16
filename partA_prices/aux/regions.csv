@@ -1,0 +1,16 @@
+region,state,county_fips,county,source_url,note
+ny_dma,CT,09001,Fairfield,https://gist.githubusercontent.com/soodoku/f0f92abcf48218993d28db61a7377e5f/raw/3ecf36ff77879bc8087058eba241ec62f54d5d1b/nielsen_2016,"Nielsen 2016 DMA list: NEW YORK, NY -- Fairfield County, CT; ... Bronx, Dutchess, Kings, Nassau, New York, Orange, Putnam, Queens, Richmond, Rockland, Suffolk, Sullivan, Ulster, Westchester Counties, NY"
+ny_dma,NY,36005,Bronx,https://gist.githubusercontent.com/soodoku/f0f92abcf48218993d28db61a7377e5f/raw/3ecf36ff77879bc8087058eba241ec62f54d5d1b/nielsen_2016,
+ny_dma,NY,36027,Dutchess,https://gist.githubusercontent.com/soodoku/f0f92abcf48218993d28db61a7377e5f/raw/3ecf36ff77879bc8087058eba241ec62f54d5d1b/nielsen_2016,
+ny_dma,NY,36047,Kings,https://gist.githubusercontent.com/soodoku/f0f92abcf48218993d28db61a7377e5f/raw/3ecf36ff77879bc8087058eba241ec62f54d5d1b/nielsen_2016,
+ny_dma,NY,36059,Nassau,https://gist.githubusercontent.com/soodoku/f0f92abcf48218993d28db61a7377e5f/raw/3ecf36ff77879bc8087058eba241ec62f54d5d1b/nielsen_2016,
+ny_dma,NY,36061,New York,https://gist.githubusercontent.com/soodoku/f0f92abcf48218993d28db61a7377e5f/raw/3ecf36ff77879bc8087058eba241ec62f54d5d1b/nielsen_2016,
+ny_dma,NY,36071,Orange,https://gist.githubusercontent.com/soodoku/f0f92abcf48218993d28db61a7377e5f/raw/3ecf36ff77879bc8087058eba241ec62f54d5d1b/nielsen_2016,
+ny_dma,NY,36079,Putnam,https://gist.githubusercontent.com/soodoku/f0f92abcf48218993d28db61a7377e5f/raw/3ecf36ff77879bc8087058eba241ec62f54d5d1b/nielsen_2016,
+ny_dma,NY,36081,Queens,https://gist.githubusercontent.com/soodoku/f0f92abcf48218993d28db61a7377e5f/raw/3ecf36ff77879bc8087058eba241ec62f54d5d1b/nielsen_2016,
+ny_dma,NY,36085,Richmond,https://gist.githubusercontent.com/soodoku/f0f92abcf48218993d28db61a7377e5f/raw/3ecf36ff77879bc8087058eba241ec62f54d5d1b/nielsen_2016,
+ny_dma,NY,36087,Rockland,https://gist.githubusercontent.com/soodoku/f0f92abcf48218993d28db61a7377e5f/raw/3ecf36ff77879bc8087058eba241ec62f54d5d1b/nielsen_2016,
+ny_dma,NY,36103,Suffolk,https://gist.githubusercontent.com/soodoku/f0f92abcf48218993d28db61a7377e5f/raw/3ecf36ff77879bc8087058eba241ec62f54d5d1b/nielsen_2016,
+ny_dma,NY,36105,Sullivan,https://gist.githubusercontent.com/soodoku/f0f92abcf48218993d28db61a7377e5f/raw/3ecf36ff77879bc8087058eba241ec62f54d5d1b/nielsen_2016,
+ny_dma,NY,36111,Ulster,https://gist.githubusercontent.com/soodoku/f0f92abcf48218993d28db61a7377e5f/raw/3ecf36ff77879bc8087058eba241ec62f54d5d1b/nielsen_2016,
+ny_dma,NY,36119,Westchester,https://gist.githubusercontent.com/soodoku/f0f92abcf48218993d28db61a7377e5f/raw/3ecf36ff77879bc8087058eba241ec62f54d5d1b/nielsen_2016,

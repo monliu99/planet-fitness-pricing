@@ -1,0 +1,98 @@
+30,867 club-months, 762 clubs (210 PF: 115 NYC DMA, 95 rest), 2023-02 .. 2026-09
+                                     spec           term    coef     se      pct   pct_lo  pct_hi  n_obs  n_pf_clubs  n_control_clubs
+                                 baseline       post_dma -0.0022 0.0183  -0.2211  -3.7333  3.4191  30584         210              550
+                                 baseline      post_rest  0.0932 0.0184   9.7639   5.8625 13.8090  30584         210              550
+                                 baseline       post_all  0.0373 0.0134   3.8035   1.1088  6.5701  30584         210              550
+                                 baseline    post_dma_y1 -0.0119 0.0154  -1.1789  -4.1164  1.8486  30584         210              550
+                                 baseline    post_dma_y2  0.0037 0.0212   0.3667  -3.7303  4.6380  30584         210              550
+                                 baseline   post_rest_y1  0.0706 0.0157   7.3137   4.0656 10.6631  30584         210              550
+                                 baseline   post_rest_y2  0.1133 0.0223  12.0019   7.1948 17.0246  30584         210              550
+                                 baseline    post_all_y1  0.0269 0.0111   2.7261   0.5188  4.9819  30584         210              550
+                                 baseline    post_all_y2  0.0453 0.0162   4.6392   1.3697  8.0141  30584         210              550
+                                 baseline  post_dma_test -0.0159 0.0162  -1.5748  -4.6515  1.6012  30584         210              550
+                                 baseline post_dma_after  0.0010 0.0197   0.0996  -3.6905  4.0388  30584         210              550
+                                 baseline      post_rest  0.0946 0.0187   9.9239   5.9593 14.0368  30584         210              550
+        baseline, SEs clustered by county       post_dma -0.0022 0.0242  -0.2211  -4.9629  4.7572  30584         210              550
+        baseline, SEs clustered by county      post_rest  0.0932 0.0210   9.7639   5.2323 14.4906  30584         210              550
+        baseline, SEs clustered by county       post_all  0.0373 0.0175   3.8035   0.2149  7.5207  30584         210              550
+        baseline, SEs clustered by county    post_dma_y1 -0.0119 0.0191  -1.1789  -4.8922  2.6794  30584         210              550
+        baseline, SEs clustered by county    post_dma_y2  0.0037 0.0282   0.3667  -5.1614  6.2170  30584         210              550
+        baseline, SEs clustered by county   post_rest_y1  0.0706 0.0179   7.3137   3.5236 11.2425  30584         210              550
+        baseline, SEs clustered by county   post_rest_y2  0.1133 0.0255  12.0019   6.4126 17.8849  30584         210              550
+        baseline, SEs clustered by county    post_all_y1  0.0269 0.0135   2.7261  -0.0227  5.5506  30584         210              550
+        baseline, SEs clustered by county    post_all_y2  0.0453 0.0214   4.6392   0.2433  9.2279  30584         210              550
+        baseline, SEs clustered by county  post_dma_test -0.0159 0.0177  -1.5748  -5.0182  1.9935  30584         210              550
+        baseline, SEs clustered by county post_dma_after  0.0010 0.0264   0.0996  -5.0815  5.5635  30584         210              550
+        baseline, SEs clustered by county      post_rest  0.0946 0.0214   9.9239   5.2864 14.7657  30584         210              550
+                           balanced panel       post_dma -0.0012 0.0191  -0.1173  -3.8025  3.7090  27188         181              443
+                           balanced panel      post_rest  0.0940 0.0187   9.8513   5.8954 13.9550  27188         181              443
+                           balanced panel       post_all  0.0398 0.0138   4.0625   1.2864  6.9146  27188         181              443
+                           balanced panel    post_dma_y1 -0.0117 0.0163  -1.1642  -4.2687  2.0410  27188         181              443
+                           balanced panel    post_dma_y2  0.0050 0.0220   0.5015  -3.7558  4.9470  27188         181              443
+                           balanced panel   post_rest_y1  0.0758 0.0156   7.8799   4.6206 11.2407  27188         181              443
+                           balanced panel   post_rest_y2  0.1105 0.0226  11.6821   6.8440 16.7393  27188         181              443
+                           balanced panel    post_all_y1  0.0304 0.0114   3.0842   0.8113  5.4084  27188         181              443
+                           balanced panel    post_all_y2  0.0470 0.0165   4.8105   1.4682  8.2629  27188         181              443
+                    control without Blink       post_dma -0.0040 0.0184  -0.3989  -3.9320  3.2642  28097         210              488
+                    control without Blink      post_rest  0.0914 0.0186   9.5758   5.6498 13.6476  28097         210              488
+                    control without Blink       post_all  0.0356 0.0136   3.6215   0.8973  6.4194  28097         210              488
+                    control without Blink    post_dma_y1 -0.0134 0.0155  -1.3328  -4.2832  1.7086  28097         210              488
+                    control without Blink    post_dma_y2  0.0017 0.0214   0.1746  -3.9550  4.4819  28097         210              488
+                    control without Blink   post_rest_y1  0.0689 0.0158   7.1356   3.8622 10.5121  28097         210              488
+                    control without Blink   post_rest_y2  0.1117 0.0225  11.8150   6.9763 16.8726  28097         210              488
+                    control without Blink    post_all_y1  0.0253 0.0112   2.5613   0.3347  4.8372  28097         210              488
+                    control without Blink    post_all_y2  0.0435 0.0164   4.4487   1.1339  7.8721  28097         210              488
+                         plan chains only       post_dma -0.0073 0.0184  -0.7254  -4.2543  2.9336  24265         210              394
+                         plan chains only      post_rest  0.0893 0.0186   9.3435   5.4194 13.4137  24265         210              394
+                         plan chains only       post_all  0.0328 0.0136   3.3316   0.6131  6.1236  24265         210              394
+                         plan chains only    post_dma_y1 -0.0167 0.0155  -1.6540  -4.5960  1.3787  24265         210              394
+                         plan chains only    post_dma_y2 -0.0014 0.0215  -0.1387  -4.2716  4.1725  24265         210              394
+                         plan chains only   post_rest_y1  0.0659 0.0159   6.8157   3.5324 10.2032  24265         210              394
+                         plan chains only   post_rest_y2  0.1107 0.0225  11.7066   6.8757 16.7558  24265         210              394
+                         plan chains only    post_all_y1  0.0222 0.0112   2.2404   0.0141  4.5162  24265         210              394
+                         plan chains only    post_all_y2  0.0412 0.0165   4.2076   0.8918  7.6323  24265         210              394
+                        county x month FE       post_dma  0.0083 0.0173   0.8372  -2.5212  4.3113  29768         196              544
+                        county x month FE      post_rest  0.0557 0.0280   5.7278   0.0701 11.7053  29768         196              544
+                        county x month FE       post_all  0.0262 0.0151   2.6574  -0.3375  5.7423  29768         196              544
+                        county x month FE    post_dma_y1  0.0032 0.0145   0.3177  -2.4962  3.2129  29768         196              544
+                        county x month FE    post_dma_y2  0.0114 0.0202   1.1449  -2.7944  5.2438  29768         196              544
+                        county x month FE   post_rest_y1  0.0335 0.0234   3.4079  -1.2372  8.2713  29768         196              544
+                        county x month FE   post_rest_y2  0.0743 0.0336   7.7130   0.8435 15.0504  29768         196              544
+                        county x month FE    post_all_y1  0.0163 0.0131   1.6442  -0.9284  4.2836  29768         196              544
+                        county x month FE    post_all_y2  0.0330 0.0176   3.3570  -0.1457  6.9825  29768         196              544
+   region-specific month FE + seasonality       post_dma  0.0100 0.0185   1.0044  -2.6005  4.7426  30584         210              550
+   region-specific month FE + seasonality      post_rest  0.0859 0.0260   8.9711   3.5426 14.6843  30584         210              550
+   region-specific month FE + seasonality       post_all  0.0415 0.0153   4.2343   1.1512  7.4113  30584         210              550
+   region-specific month FE + seasonality    post_dma_y1 -0.0002 0.0157  -0.0172  -3.0483  3.1088  30584         210              550
+   region-specific month FE + seasonality    post_dma_y2  0.0161 0.0214   1.6201  -2.5626  5.9824  30584         210              550
+   region-specific month FE + seasonality   post_rest_y1  0.0530 0.0228   5.4452   0.8248 10.2773  30584         210              550
+   region-specific month FE + seasonality   post_rest_y2  0.1146 0.0304  12.1407   5.6381 19.0436  30584         210              550
+   region-specific month FE + seasonality    post_all_y1  0.0248 0.0136   2.5144  -0.1807  5.2823  30584         210              550
+   region-specific month FE + seasonality    post_all_y2  0.0535 0.0176   5.4970   1.9133  9.2068  30584         210              550
+                                   weekly       post_dma  0.0019 0.0173   0.1895  -3.1475  3.6414 136357         210              555
+                                   weekly      post_rest  0.0967 0.0188  10.1525   6.1679 14.2865 136357         210              555
+                                   weekly       post_all  0.0409 0.0130   4.1719   1.5484  6.8632 136357         210              555
+                     imputation estimator       post_dma -0.0052 0.0185  -0.5233  -4.0797  3.1650  30865         210              550
+                     imputation estimator      post_rest  0.0993 0.0189  10.4449   6.4124 14.6303  30865         210              550
+                     imputation estimator       post_all  0.0381 0.0137   3.8855   1.1316  6.7144  30865         210              550
+with each cohort's PF pre-trend (fragile)       post_dma -0.1354 0.0893 -12.6650 -26.7048  4.0641  30865         210              550
+with each cohort's PF pre-trend (fragile)      post_rest -0.0380 0.0276  -3.7290  -8.8107  1.6358  30865         210              550
+with each cohort's PF pre-trend (fragile)       post_all -0.0950 0.0533  -9.0654 -18.0918  0.9558  30865         210              550
+with each cohort's PF pre-trend (fragile)      trend_dma  0.0710 0.0462   7.3581  -1.9447 17.5434  30865         210              550
+with each cohort's PF pre-trend (fragile)     trend_rest  0.0719 0.0167   7.4549   3.9926 11.0324  30865         210              550
+              naive: no chain seasonality       post_dma  0.0066 0.0181   0.6596  -2.8569  4.3034  30584         210              550
+              naive: no chain seasonality      post_rest  0.0837 0.0180   8.7306   4.9515 12.6457  30584         210              550
+              naive: no chain seasonality       post_all  0.0386 0.0133   3.9306   1.2616  6.6699  30584         210              550
+
+baseline leads / transition months:
+ cohort  event_time   pct  pct_lo  pct_hi
+   dma          -4 -2.64   -6.40    1.28
+   dma          -3 -4.91  -10.20    0.68
+   dma          -2 -8.02  -13.51   -2.17
+   dma          -1 -9.34  -15.29   -2.97
+  rest          -5 11.06    7.25   15.01
+  rest          -4  8.72    5.06   12.50
+  rest          -3  8.43    4.02   13.03
+  rest          -2  0.07   -3.50    3.78
+  rest          -1 -2.94   -6.93    1.22
+wrote _out/b_event_study.png, b_event_study_robust.png, b_trends.png, b_yoy_gap.png, b_did_table.csv, b_event_study_coefs.csv

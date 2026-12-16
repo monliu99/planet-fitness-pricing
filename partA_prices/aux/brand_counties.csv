@@ -1,0 +1,179 @@
+brand,state,county_fips,n_clubs
+Anytime,CT,09001,2
+Anytime,CT,09003,9
+Anytime,CT,09007,3
+Anytime,CT,09009,3
+Anytime,CT,09011,4
+Anytime,CT,09013,2
+Anytime,CT,09015,1
+Anytime,NY,36007,1
+Anytime,NY,36067,1
+Anytime,NY,36069,1
+Anytime,NY,36071,4
+Anytime,NY,36091,1
+Anytime,NY,36111,1
+Anytime,NY,36113,1
+Anytime,NY,36115,2
+Anytime,NY,36117,1
+Anytime,NY,36119,7
+Blink,NY,36005,13
+Blink,NY,36047,16
+Blink,NY,36055,1
+Blink,NY,36059,4
+Blink,NY,36061,12
+Blink,NY,36067,2
+Blink,NY,36081,9
+Blink,NY,36103,5
+Blink,NY,36119,2
+Crunch,CT,09001,2
+Crunch,CT,09003,1
+Crunch,CT,09009,3
+Crunch,NY,36001,1
+Crunch,NY,36005,2
+Crunch,NY,36027,1
+Crunch,NY,36029,5
+Crunch,NY,36047,8
+Crunch,NY,36059,2
+Crunch,NY,36061,14
+Crunch,NY,36063,1
+Crunch,NY,36067,6
+Crunch,NY,36071,1
+Crunch,NY,36081,2
+Crunch,NY,36083,1
+Crunch,NY,36085,2
+Crunch,NY,36087,2
+Crunch,NY,36093,1
+Crunch,NY,36103,5
+Crunch,NY,36109,1
+Crunch,NY,36119,3
+Edge Fitness,CT,09001,6
+Edge Fitness,CT,09003,4
+Edge Fitness,CT,09009,5
+Equinox,CT,09001,3
+Equinox,NY,36047,4
+Equinox,NY,36059,4
+Equinox,NY,36061,36
+Equinox,NY,36081,1
+Equinox,NY,36103,1
+Equinox,NY,36119,4
+Gold's Gym,CT,09003,1
+Gold's Gym,NY,36027,2
+Gold's Gym,NY,36055,2
+Gold's Gym,NY,36071,7
+Gold's Gym,NY,36079,1
+Gold's Gym,NY,36103,6
+LA Fitness,CT,09001,4
+LA Fitness,CT,09003,3
+LA Fitness,CT,09009,1
+LA Fitness,NY,36005,2
+LA Fitness,NY,36029,6
+LA Fitness,NY,36055,6
+LA Fitness,NY,36059,7
+LA Fitness,NY,36063,1
+LA Fitness,NY,36081,1
+LA Fitness,NY,36085,4
+LA Fitness,NY,36103,12
+LA Fitness,NY,36119,4
+Life Time,CT,09001,2
+Life Time,NY,36047,3
+Life Time,NY,36059,2
+Life Time,NY,36061,8
+Life Time,NY,36119,2
+NYSC,CT,09003,1
+NYSC,NY,36047,3
+NYSC,NY,36059,6
+NYSC,NY,36061,29
+NYSC,NY,36079,2
+NYSC,NY,36081,13
+NYSC,NY,36087,2
+NYSC,NY,36103,1
+NYSC,NY,36119,14
+Orangetheory,CT,09001,10
+Orangetheory,CT,09003,4
+Orangetheory,CT,09009,4
+Orangetheory,NY,36001,2
+Orangetheory,NY,36027,1
+Orangetheory,NY,36029,4
+Orangetheory,NY,36047,5
+Orangetheory,NY,36055,2
+Orangetheory,NY,36059,14
+Orangetheory,NY,36061,15
+Orangetheory,NY,36067,2
+Orangetheory,NY,36069,1
+Orangetheory,NY,36071,2
+Orangetheory,NY,36081,8
+Orangetheory,NY,36085,3
+Orangetheory,NY,36087,2
+Orangetheory,NY,36091,2
+Orangetheory,NY,36093,1
+Orangetheory,NY,36103,13
+Orangetheory,NY,36109,1
+Orangetheory,NY,36119,7
+Planet Fitness,CT,09001,9
+Planet Fitness,CT,09003,11
+Planet Fitness,CT,09005,2
+Planet Fitness,CT,09007,1
+Planet Fitness,CT,09009,16
+Planet Fitness,CT,09011,3
+Planet Fitness,CT,09013,1
+Planet Fitness,CT,09015,2
+Planet Fitness,NY,36001,4
+Planet Fitness,NY,36005,11
+Planet Fitness,NY,36007,2
+Planet Fitness,NY,36011,1
+Planet Fitness,NY,36013,2
+Planet Fitness,NY,36015,1
+Planet Fitness,NY,36019,1
+Planet Fitness,NY,36021,1
+Planet Fitness,NY,36023,1
+Planet Fitness,NY,36027,4
+Planet Fitness,NY,36029,7
+Planet Fitness,NY,36037,1
+Planet Fitness,NY,36045,1
+Planet Fitness,NY,36047,15
+Planet Fitness,NY,36053,1
+Planet Fitness,NY,36055,10
+Planet Fitness,NY,36057,1
+Planet Fitness,NY,36059,11
+Planet Fitness,NY,36061,12
+Planet Fitness,NY,36063,2
+Planet Fitness,NY,36065,4
+Planet Fitness,NY,36067,5
+Planet Fitness,NY,36069,3
+Planet Fitness,NY,36071,7
+Planet Fitness,NY,36075,2
+Planet Fitness,NY,36079,2
+Planet Fitness,NY,36081,11
+Planet Fitness,NY,36083,3
+Planet Fitness,NY,36085,3
+Planet Fitness,NY,36087,2
+Planet Fitness,NY,36091,2
+Planet Fitness,NY,36093,2
+Planet Fitness,NY,36103,21
+Planet Fitness,NY,36109,1
+Planet Fitness,NY,36111,1
+Planet Fitness,NY,36113,1
+Planet Fitness,NY,36119,6
+Retro Fitness,NY,36001,4
+Retro Fitness,NY,36005,2
+Retro Fitness,NY,36047,3
+Retro Fitness,NY,36059,4
+Retro Fitness,NY,36061,1
+Retro Fitness,NY,36065,1
+Retro Fitness,NY,36081,5
+Retro Fitness,NY,36085,3
+Retro Fitness,NY,36087,4
+Retro Fitness,NY,36103,4
+Snap Fitness,CT,09001,2
+Snap Fitness,CT,09007,2
+Snap Fitness,CT,09011,3
+Snap Fitness,NY,36015,2
+Snap Fitness,NY,36029,5
+Snap Fitness,NY,36055,1
+Snap Fitness,NY,36063,2
+Snap Fitness,NY,36071,1
+Snap Fitness,NY,36073,1
+Snap Fitness,NY,36087,2
+Snap Fitness,NY,36101,1
+Snap Fitness,NY,36119,1
+Snap Fitness,NY,36123,1

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+
+# Office lock files (created while a file is open in PowerPoint or Word)
+~$*
+
+# Advan-derived data (licensed through Dewey; not shared)
+data/raw/
+data/clean/visits_club_*.parquet
+data/clean/fitness_pois_ct_ny.parquet
+data/clean/estimation_panel.parquet
+data/clean/market_county_month.parquet
+data/clean/gym_counts_brand_month.parquet

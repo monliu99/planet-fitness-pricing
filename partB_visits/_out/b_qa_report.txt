@@ -1,0 +1,171 @@
+== Clubs, rows and visits by brand x state (full months only) ==
+         brand  state  clubs  club_months  med_monthly_visits  pct_rows_balanced
+       Anytime     CT     24         1019              1391.0               95.0
+       Anytime     NY     20          745              2759.0               83.0
+         Blink     NY     62         2487              8307.0               90.0
+        Crunch     CT      6          202              5226.0               65.0
+        Crunch     NY     58         2365              6116.0               89.0
+  Edge Fitness     CT     15          660             21178.0              100.0
+       Equinox     CT      3          132              8624.0              100.0
+       Equinox     NY     50         2108              6561.0               92.0
+    Gold's Gym     CT      1           44              2560.0              100.0
+    Gold's Gym     NY     17          663              8811.0               93.0
+    LA Fitness     CT      8          292              9267.0               45.0
+    LA Fitness     NY     43         1695             20253.0               83.0
+     Life Time     CT      2           78              2372.0               56.0
+     Life Time     NY     15          593              6280.0               89.0
+          NYSC     CT      1           44              3039.0              100.0
+          NYSC     NY     70         2785              5281.0               96.0
+  Orangetheory     CT     18          754              1188.0               58.0
+  Orangetheory     NY     85         3465              2557.0               83.0
+Planet Fitness     CT     45         1919              9967.0               94.0
+Planet Fitness     NY    165         6692             11683.0               92.0
+ Retro Fitness     NY     31         1172              9690.0               83.0
+  Snap Fitness     CT      7          308              1645.0              100.0
+  Snap Fitness     NY     16          645              2314.0               96.0
+
+== Months covered (full_month = false rows are partial; panel-wide partial months listed) ==
+first_month  last_month  n_full_months  pct_rows_partial                                           partial_months
+ 2023-01-01  2026-10-01             44              4.78  [datetime.date(2023, 1, 1), datetime.date(2026, 10, 1)]
+
+== Clubs observed per month (watch for panel jumps) ==
+     month  Planet Fitness  Crunch  Blink  Anytime  LA Fitness  Life Time  Equinox  Orangetheory  Retro Fitness  NYSC  Edge Fitness  Snap Fitness  Gold's Gym
+2023-01-01             185      57     63       40          46         13       48            89             30    70            15            24          19
+2023-02-01             187      57     61       40          46         13       49            92             30    70            15            24          18
+2023-03-01             187      57     61       40          46         13       49            92             30    70            15            23          18
+2023-04-01             187      57     61       40          46         13       49            94             30    68            15            23          18
+2023-05-01             188      57     61       40          47         13       49            94             30    68            15            23          18
+2023-06-01             188      57     61       40          47         13       49            95             30    68            15            23          18
+2023-07-01             189      57     62       40          47         13       49            96             29    67            15            23          18
+2023-08-01             189      57     61       40          47         13       49            96             29    67            15            23          18
+2023-09-01             189      57     61       40          47         14       49            96             30    67            15            23          18
+2023-10-01             189      57     61       40          47         14       49            96             30    66            15            23          18
+2023-11-01             189      59     61       40          47         15       49            96             30    66            15            23          18
+2023-12-01             189      59     61       40          47         15       49            96             30    66            15            23          18
+2024-01-01             189      60     61       40          47         15       49            96             30    65            15            23          18
+2024-02-01             190      60     61       40          47         15       49            97             29    65            15            23          18
+2024-03-01             191      60     61       41          47         15       50            97             29    66            15            22          18
+2024-04-01             191      60     61       41          47         16       50            98             29    65            15            22          18
+2024-05-01             191      60     61       40          46         16       50            97             29    65            15            22          18
+2024-06-01             191      60     61       40          46         16       50            97             29    65            15            22          16
+2024-07-01             192      60     61       40          46         16       50            98             28    64            15            21          16
+2024-08-01             192      60     61       40          49         16       50            98             28    64            15            21          15
+2024-09-01             192      60     61       40          49         16       53            98             27    64            15            21          15
+2024-10-01             194      59     59       40          50         16       53            98             27    63            15            21          15
+2024-11-01             194      59     59       40          50         16       53           100             27    63            15            21          15
+2024-12-01             197      59     59       40          50         16       53           100             27    63            15            21          15
+2025-01-01             197      58     57       40          50         16       53            99             27    63            15            21          15
+2025-02-01             198      58     55       40          48         16       53            99             27    63            15            21          15
+2025-03-01             198      58     52       40          45         16       53            99             27    63            15            21          15
+2025-04-01             199      58     52       40          45         16       53            99             25    63            15            21          15
+2025-05-01             199      58     52       40          45         16       53            99             25    63            15            21          15
+2025-06-01             200      58     52       40          45         16       53           100             25    63            15            21          15
+2025-07-01             199      58     52       40          45         16       53           100             25    63            15            21          15
+2025-08-01             199      58     52       40          45         16       53            99             25    63            15            21          15
+2025-09-01             199      59     52       39          45         16       52            99             24    63            15            21          15
+2025-10-01             204      59     52       39          45         16       52            99             24    63            15            21          15
+2025-11-01             206      59     52       41          45         16       52            97             24    63            15            21          15
+2025-12-01             206      59     52       42          44         16       52            97             24    63            15            21          15
+2026-01-01             206      59     52       41          44         16       52            97             24    63            15            21          15
+2026-02-01             205      59     52       41          44         16       52            97             24    63            15            21          15
+2026-03-01             207      59     52       41          42         16       52            97             24    63            15            21          15
+2026-04-01             207      59     52       41          42         16       52            97             24    63            15            21          15
+2026-05-01             207      59     52       41          41         16       52            95             24    63            15            21          15
+2026-06-01             207      61     52       41          41         16       52            93             23    63            15            21          15
+2026-07-01             207      60     52       41          40         16       52            93             23    63            15            21          15
+2026-08-01             207      60     52       40          40         16       51            93             23    63            15            21          15
+2026-09-01             207      60     52       40          39         16       51            93             23    63            15            21          15
+2026-10-01             207      60     52       40          39         16       51            93             23    63            15            21          15
+
+== Advan re-ids merged (same brand + address, consecutive) and duplicate POIs dropped ==
+             what       brand    location_name                                      loc  club_id    now_id
+duplicate dropped  LA Fitness  Esporta Fitness              1600eastridgeroad|rochester  6315293   4939422
+duplicate dropped  LA Fitness  Esporta Fitness                 1867westridgeroad|greece  6315290   4939423
+       renumbered  LA Fitness  Esporta Fitness            100marketplacedrive|henrietta  6315283  13285817
+       renumbered  LA Fitness  Esporta Fitness                1012unionroad|west seneca  6315232  13285791
+       renumbered  LA Fitness  Esporta Fitness             1600southeastroad|farmington  6315259  13285812
+       renumbered  LA Fitness  Esporta Fitness                3040sheridandrive|amherst  6315252  13285808
+       renumbered  LA Fitness  Esporta Fitness             3701mckinleyparkway|blasdell  6315244  13285801
+       renumbered  LA Fitness  Esporta Fitness               3737unionroad7|cheektowaga  6315220  13285781
+       renumbered  LA Fitness  Esporta Fitness          411barnumavenuecutoff|stratford  6315251  13285807
+       renumbered  LA Fitness  Esporta Fitness                  5089transitroad|buffalo  6315282  13285816
+       renumbered  LA Fitness  Esporta Fitness  6610niagarafallsboulevard|niagara falls  6315281  13285815
+       renumbered  LA Fitness  Esporta Fitness                      929holtroad|webster  6315246  13285803
+
+== Club entries/exits inside the window (openings/closures, e.g. Blink 2024) ==
+         brand  entered  exited  advan_close_date_set
+       Anytime        4       4                     4
+         Blink        1      12                    12
+        Crunch        7       4                     4
+  Edge Fitness        0       0                     0
+       Equinox        5       2                     2
+    Gold's Gym        0       4                     4
+    LA Fitness        5      12                    12
+     Life Time        4       1                     1
+          NYSC        1       8                     8
+  Orangetheory       14      10                    10
+Planet Fitness       25       3                     3
+ Retro Fitness        1       8                     8
+  Snap Fitness        0       3                     3
+
+== Missing county / zero visits ==
+no_county  no_county_pr  zero_or_null_visits  n_rows
+        0             0                    0   32416
+
+== Daily array vs weekly total (ratio should be ~1) ==
+ratio  weeks_missing_daily
+  1.0                    0
+
+== Weekly visitor floor (Advan bottom-codes small POIs; high shares = noisy club) ==
+         brand  min_weekly_visitors  pct_weeks_at_floor
+       Anytime                 21.0                 0.0
+         Blink                110.0                 0.0
+        Crunch                 10.0                 0.0
+  Edge Fitness                542.0                 0.0
+       Equinox                 10.0                 0.0
+    Gold's Gym                 40.0                 0.0
+    LA Fitness                 10.0                 0.0
+     Life Time                 11.0                 0.0
+          NYSC                 24.0                 0.0
+  Orangetheory                 10.0                 0.1
+Planet Fitness                 11.0                 0.0
+ Retro Fitness                 84.0                 0.0
+  Snap Fitness                 17.0                 0.0
+
+== Unmatched fitness POIs: most common names (check for chains we missed) ==
+                                                 location_name  clubs
+                       fitness and recreational sports centers   4676
+ihrsa (international health, racquet & sportsclub association)    259
+                                                crossfit, inc.    247
+                                                  club pilates     85
+                                                    pure barre     53
+                                                    stretchlab     43
+                                                    jazzercise     34
+                                                soulcycle inc.     29
+                                    f45 training holdings inc.     27
+                                                          ywca     25
+                               my gym childrens fitness center     22
+                                                     solidcore     21
+                                      fit body boot camp, inc.     18
+                                                the little gym     17
+                                                      cyclebar     16
+                                                       barry's     16
+                                                corepower yoga     13
+                                                 rumble boxing     13
+                                                cko kickboxing     13
+                                                       yogasix     12
+                                               ilovekickboxing     10
+                                                powerhouse gym     10
+                                             the max challenge      9
+                                     the bar method media, inc      9
+                                                        barre3      8
+                                                        9round      8
+                                             title boxing club      8
+                                                    healthtrax      8
+                                             row house fitness      7
+                                              central rock gym      7
+
+== Matched clubs whose name doesn't look like the brand (possible false matches) ==
+brand                             location_name  clubs
+ NYSC  Town Sports International Holdings, Inc.     34
+ NYSC                 Town Sports International      1

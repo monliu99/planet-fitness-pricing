@@ -1,0 +1,14 @@
+read visits: 32,416 rows
+read prices: 8,188 rows
+read market: 3,124 rows
+read brand_counts: 7,814 rows
+read factors: 15 rows
+duplicate POIs (same brand within 80 m or same street address): 58 locations with 120 POIs; dropping 62 POIs (NYSC 33, Planet Fitness 6, Equinox 6, Crunch 5, Gold's Gym 5, Snap Fitness 3, Retro Fitness 2, Life Time 1, Blink 1); list in _out/d1_duplicate_clubs.csv
+visits, full months only: 28,589 club-months, 701 clubs, 44 months (2023-02-01 to 2026-09-01)
+merge prices (brand, county_fips, month; m:1): 28,589 rows, 0 without a price
+merge visits-to-members factors (nest, year; row == 'year'): 28,589 rows
+aggregate to market x brand x month: 7,792 rows, 51 markets, 13 brands
+merge market_county_month (county_fips_pr, month; m:1): 7,792 rows, all matched
+merge gym_counts_brand_month (county_fips_pr, month, brand; 1:1): 7,792 rows, 0 without an open-club count
+shares: market size = adult_pop; 0 market-months with s0 <= 0 (y missing there); inside share mean 0.297, max 0.868
+wrote data/clean/estimation_panel.parquet: 7,792 rows x 44 columns
